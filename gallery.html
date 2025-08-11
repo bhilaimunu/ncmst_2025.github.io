@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery | NCMST-2025</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="text-gray-300">
+
+    <!-- MODIFIED: Changed navbar background to bg-blue-900 -->
+    <nav id="navbar" class="fixed top-0 left-0 right-0 z-50 p-4 transition-all duration-300 bg-blue-900">
+        <div class="container mx-auto flex justify-between items-center">
+            <a href="index.html" class="flex items-center space-x-3" title="Home">
+                <img src="logo.jpg" alt="NCMST-2025 Logo" class="h-14 w-auto rounded-lg">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-8 h-8 text-white hover:text-amber-500 transition">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 12l8.954-8.955c.44-.439 1.152-.439 1.591 0L21.75 12M4.5 9.75v10.125c0 .621.504 1.125 1.125 1.125H9.75v-4.875c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125V21h4.125c.621 0 1.125-.504 1.125-1.125V9.75M8.25 21h7.5" />
+                </svg>
+            </a>
+            <div class="hidden md:flex space-x-8 text-lg">
+                <a href="index.html#about-ncmst" class="text-gray-300 hover:text-amber-500 transition">About</a>
+                 <a href="dates.html" class="text-gray-300 hover:text-amber-500 transition">Important Dates</a>
+                <a href="call-for-papers.html" class="text-gray-300 hover:text-amber-500 transition">Call for Papers</a>
+                <a href="committees.html" class="text-gray-300 hover:text-amber-500 transition">Committees</a>
+               
+                <a href="registration.html" class="text-gray-300 hover:text-amber-500 transition">Register</a>
+                <a href="contact.html" class="text-gray-300 hover:text-amber-500 transition">Contact</a>
+				<a href="gallery.html" class="text-gray-300 hover:text-amber-500 transition">Gallery</a>
+            </div>
+        </div>
+    </nav>
+
+    <section id="gallery" class="py-20 bg-white mt-16" style="background-image: url('dates_background.jpg');">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl md:text-5xl font-bold mb-12 text-black text-center section-heading">Gallery</h2>
+            
+            <!-- Responsive Photo Grid -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8">
+                
+                <!-- Gallery Item 1 -->
+                <div class="group">
+                    <img src="https://placehold.co/600x400/1e3a8a/f59e0b?text=NCMST-2025" alt="Description of image 1" class="w-full h-auto object-cover rounded-lg shadow-lg transform group-hover:shadow-xl group-hover:-translate-y-1 transition-all duration-300">
+                    <p class="mt-2 text-center text-gray-600 text-sm">Inauguration Ceremony</p>
+                </div>
+
+                <!-- Gallery Item 2 -->
+                <div class="group">
+                    <img src="https://placehold.co/600x400/1e3a8a/f59e0b?text=Your+Photo" alt="Description of image 2" class="w-full h-auto object-cover rounded-lg shadow-lg transform group-hover:shadow-xl group-hover:-translate-y-1 transition-all duration-300">
+                    <p class="mt-2 text-center text-gray-600 text-sm">Keynote Speaker Session</p>
+                </div>
+
+                <!-- Gallery Item 3 -->
+                <div class="group">
+                    <img src="https://placehold.co/600x400/1e3a8a/f59e0b?text=Your+Photo" alt="Description of image 3" class="w-full h-auto object-cover rounded-lg shadow-lg transform group-hover:shadow-xl group-hover:-translate-y-1 transition-all duration-300">
+                    <p class="mt-2 text-center text-gray-600 text-sm">Poster Presentations</p>
+                </div>
+
+                <!-- Gallery Item 4 -->
+                <div class="group">
+                    <img src="https://placehold.co/600x400/1e3a8a/f59e0b?text=Your+Photo" alt="Description of image 4" class="w-full h-auto object-cover rounded-lg shadow-lg transform group-hover:shadow-xl group-hover:-translate-y-1 transition-all duration-300">
+                    <p class="mt-2 text-center text-gray-600 text-sm">Networking Lunch</p>
+                </div>
+
+                <!-- Gallery Item 5 -->
+                <div class="group">
+                    <img src="https://placehold.co/600x400/1e3a8a/f59e0b?text=Your+Photo" alt="Description of image 5" class="w-full h-auto object-cover rounded-lg shadow-lg transform group-hover:shadow-xl group-hover:-translate-y-1 transition-all duration-300">
+                    <p class="mt-2 text-center text-gray-600 text-sm">Lab Tour at IIST</p>
+                </div>
+
+                <!-- Gallery Item 6 -->
+                <div class="group">
+                    <img src="https://placehold.co/600x400/1e3a8a/f59e0b?text=Your+Photo" alt="Description of image 6" class="w-full h-auto object-cover rounded-lg shadow-lg transform group-hover:shadow-xl group-hover:-translate-y-1 transition-all duration-300">
+                    <p class="mt-2 text-center text-gray-600 text-sm">Group Photo of Attendees</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-black text-white py-8">
+        <div class="container mx-auto px-4 text-center text-gray-400">
+            <p>© 2025 NCMST - Indian Institute of Space Science and Technology. All rights reserved.</p>
+            <p class="mt-2 text-sm"></p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

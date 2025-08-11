@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration | NCMST-2025</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="text-gray-300">
+
+    <!-- MODIFIED: Changed navbar background to bg-blue-900 -->
+    <nav id="navbar" class="fixed top-0 left-0 right-0 z-50 p-4 transition-all duration-300 bg-blue-900">
+        <div class="container mx-auto flex justify-between items-center">
+            <a href="index.html" class="flex items-center space-x-3" title="Home">
+                <img src="logo.jpg" alt="NCMST-2025 Logo" class="h-14 w-auto rounded-lg">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-8 h-8 text-white hover:text-amber-500 transition">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 12l8.954-8.955c.44-.439 1.152-.439 1.591 0L21.75 12M4.5 9.75v10.125c0 .621.504 1.125 1.125 1.125H9.75v-4.875c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125V21h4.125c.621 0 1.125-.504 1.125-1.125V9.75M8.25 21h7.5" />
+                </svg>
+            </a>
+            <div class="hidden md:flex space-x-8 text-lg">
+                <a href="index.html#about-ncmst" class="text-gray-300 hover:text-amber-500 transition">About</a>
+                 <a href="dates.html" class="text-gray-300 hover:text-amber-500 transition">Important Dates</a>
+                <a href="call-for-papers.html" class="text-gray-300 hover:text-amber-500 transition">Call for Papers</a>
+                <a href="committees.html" class="text-gray-300 hover:text-amber-500 transition">Committees</a>
+               
+                <a href="registration.html" class="text-gray-300 hover:text-amber-500 transition">Register</a>
+                <a href="contact.html" class="text-gray-300 hover:text-amber-500 transition">Contact</a>
+				<a href="gallery.html" class="text-gray-300 hover:text-amber-500 transition">Gallery</a>
+            </div>
+        </div>
+    </nav>
+
+    <section id="registration" class="py-20 bg-white mt-16" style="background-image: url('dates_background.jpg');">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-4xl md:text-5xl font-bold mb-4 text-black section-heading">Registration</h2>
+			<p class="text-xl text-gray-700 mb-12">Registration fee includes food and registration kit.</p>
+            <div class="grid md:grid-cols-3 gap-6 max-w-3xl mx-auto">
+                <div class="bg-blue-800 p-8 rounded-lg border-t-4 border-amber-500 shadow-lg flex flex-col height: 100px;width: 50%;" >
+                    <h3 class="text-2xl font-bold text-white mb-4">Student</h3>
+                    <p class="text-4xl font-bold text-white mb-4">₹1500</p>
+                    <p class="text-white mb-4">+ 18% GST</p>
+                </div>
+                <div class="bg-blue-800 p-8 rounded-lg border-t-4 border-amber-500 shadow-lg flex flex-col">
+                    <h3 class="text-2xl font-bold text-white mb-4">Faculty / Scientist</h3>
+                    <p class="text-4xl font-bold text-white mb-4">₹3000</p>
+                    <p class="text-white mb-4">+ 18% GST</p>
+                </div>
+                <div class="bg-blue-800 p-8 rounded-lg border-t-4 border-amber-500 shadow-lg flex flex-col">
+                    <h3 class="text-2xl font-bold text-white mb-4">Industry</h3>
+                    <p class="text-4xl font-bold text-white mb-4">₹5000</p>
+                    <p class="text-white mb-4">+ 18% GST</p>
+                </div>
+            </div>
+            
+            
+            <div class="bg-blue-800 rounded-xl shadow-2xl w-full max-w-3xl mx-auto mt-12">
+                <div class="flex justify-between items-center p-6 border-b border-gray-700">
+                    <h2 class="text-3xl font-bold text-white">Register for NCMST-2025</h2>
+                </div>
+                <!-- MODIFIED: Added note about mandatory fields -->
+                <p class="text-sm text-gray-400 text-left px-8 pt-6 -mb-2">Fields marked with <span class="text-red-500 font-bold">*</span> are mandatory.</p>
+                <form action="https://formspree.io/f/your_unique_id" method="POST" enctype="multipart/form-data" class="p-8">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div>
+                            <!-- MODIFIED: Added red asterisk -->
+                            <label for="title" class="block text-sm font-medium text-gray-300 mb-1">Title <span class="text-red-500 ml-1">*</span></label>
+                            <select id="title" name="title" required class="w-full bg-gray-700 border border-gray-600 rounded-md py-2 px-3 text-white focus:outline-none focus:ring-2 focus:ring-amber-500">
+                                <option value="" disabled selected>Select a Title</option>
+                                <option>Dr.</option>
+                                <option>Prof.</option>
+                                <option>Mr.</option>
+                                <option>Ms.</option>
+                                <option>Mrs.</option>
+                            </select>
+                        </div>
+                        <div>
+                            <!-- MODIFIED: Added red asterisk -->
+                            <label for="full-name" class="block text-sm font-medium text-gray-300 mb-1">Full Name <span class="text-red-500 ml-1">*</span></label>
+                            <input type="text" id="full-name" name="full-name" required class="w-full bg-gray-700 border border-gray-600 rounded-md py-2 px-3 text-white focus:outline-none focus:ring-2 focus:ring-amber-500">
+                        </div>
+                        <div>
+                            <!-- MODIFIED: Added red asterisk -->
+                            <label for="email" class="block text-sm font-medium text-gray-300 mb-1">Email Address <span class="text-red-500 ml-1">*</span></label>
+                            <input type="email" id="email" name="email" required class="w-full bg-gray-700 border border-gray-600 rounded-md py-2 px-3 text-white focus:outline-none focus:ring-2 focus:ring-amber-500">
+                        </div>
+                        <div>
+                            <!-- MODIFIED: Added red asterisk -->
+                            <label for="phone" class="block text-sm font-medium text-gray-300 mb-1">Phone Number <span class="text-red-500 ml-1">*</span></label>
+                            <input type="tel" id="phone" name="phone" required class="w-full bg-gray-700 border border-gray-600 rounded-md py-2 px-3 text-white focus:outline-none focus:ring-2 focus:ring-amber-500">
+                        </div>
+                        <div class="md:col-span-2">
+                            <!-- MODIFIED: Added red asterisk -->
+                            <label for="institution" class="block text-sm font-medium text-gray-300 mb-1">Institution / Organization <span class="text-red-500 ml-1">*</span></label>
+                            <input type="text" id="institution" name="institution" required class="w-full bg-gray-700 border border-gray-600 rounded-md py-2 px-3 text-white focus:outline-none focus:ring-2 focus:ring-amber-500">
+                        </div>
+                        <div class="md:col-span-2 pt-4 border-t border-gray-700">
+                            <!-- MODIFIED: Added red asterisk -->
+                            <label for="category" class="block text-sm font-medium text-gray-300 mb-1">Registration Category <span class="text-red-500 ml-1">*</span></label>
+                            <select id="category" name="category" required class="w-full bg-gray-700 border border-gray-600 rounded-md py-2 px-3 text-white focus:outline-none focus:ring-2 focus:ring-amber-500">
+                                <option value="" disabled selected>Select a category</option>
+                                <option value="student">Student (₹1500 + 18% GST)</option>
+                                <option value="faculty">Faculty / Scientist (₹3000 + 18% GST)</option>
+                                <option value="industry">Industry (₹5000 + 18% GST)</option>
+                            </select>
+                        </div>
+                        
+                        <div class="md:col-span-2 pt-4 border-t border-gray-700">
+                             <label class="block text-sm font-medium text-gray-300 mb-2">Presenting a Paper?</label>
+                             <a href="assets/NCMST_Abstract_Template.docx" download class="inline-flex items-center gap-2 bg-amber-500 hover:bg-amber-600 text-gray-900 font-bold py-2 px-4 rounded-md transition-colors">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 20 20" fill="currentColor">
+                                  <path fill-rule="evenodd" d="M3 17a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1zm3.293-7.707a1 1 0 011.414 0L9 10.586V3a1 1 0 112 0v7.586l1.293-1.293a1 1 0 111.414 1.414l-3 3a1 1 0 01-1.414 0l-3-3a1 1 0 010-1.414z" clip-rule="evenodd" />
+                                </svg>
+                                Download Abstract Template
+                             </a>
+                        </div>
+                        
+                        <div class="md:col-span-2 pt-4 border-t border-gray-700">
+                            <label class="block text-sm font-medium text-gray-300 mb-2">Presentation Type</label>
+                            <div class="flex items-center space-x-6">
+                                <label class="flex items-center"><input type="radio" name="presentation_type" value="oral" class="h-4 w-4 text-amber-600 bg-gray-700 border-gray-600 focus:ring-amber-500"> <span class="ml-2">Oral Presentation</span></label>
+                                <label class="flex items-center"><input type="radio" name="presentation_type" value="poster" class="h-4 w-4 text-amber-600 bg-gray-700 border-gray-600 focus:ring-amber-500"> <span class="ml-2">Poster</span></label>
+                                <label class="flex items-center"><input type="radio" name="presentation_type" value="none" checked class="h-4 w-4 text-amber-600 bg-gray-700 border-gray-600 focus:ring-amber-500"> <span class="ml-2">Attending Only</span></label>
+                            </div>
+                        </div>
+                        <div class="md:col-span-2">
+                            <label for="abstract-title" class="block text-sm font-medium text-gray-300 mb-1">Title of Abstract (if presenting)</label>
+                            <input type="text" id="abstract-title" name="abstract-title" class="w-full bg-gray-700 border border-gray-600 rounded-md py-2 px-3 text-white focus:outline-none focus:ring-2 focus:ring-amber-500">
+                        </div>
+
+                        <div class="md:col-span-2">
+                            <label for="abstract-upload" class="block text-sm font-medium text-gray-300 mb-1">Upload Abstract File</label>
+                            <input type="file" name="abstract-upload" id="abstract-upload" class="hidden" accept=".pdf,.doc,.docx">
+                            <label for="abstract-upload" class="cursor-pointer inline-flex items-center px-4 py-2 bg-gray-600 border border-gray-500 rounded-md text-sm font-medium text-gray-300 hover:bg-gray-500">
+                                Choose File...
+                            </label>
+                            <p class="text-xs text-gray-400 mt-1">Required for presenters. Accepted formats: PDF, DOC, DOCX.</p>
+                        </div>
+
+                        <div class="md:col-span-2 pt-4 border-t border-gray-700">
+                            <!-- MODIFIED: Added red asterisk -->
+                            <label for="Payment_ID" class="block text-sm font-medium text-gray-300 mb-1">Payment ID <span class="text-red-500 ml-1">*</span></label>
+                            <input type="text" id="Payment_ID" name="dd-number" required placeholder="Enter Payment ID" class="w-full bg-gray-700 border border-gray-600 rounded-md py-2 px-3 text-white focus:outline-none focus:ring-2 focus:ring-amber-500">
+                            <p class="text-xs text-gray-400 mt-1">Registration is invalid without the Payment ID, which must reach IIST by November 15, 2025.</p>
+                        </div>
+                        
+                        <div class="md:col-span-2 pt-4 border-t border-gray-700">
+                            <!-- MODIFIED: Added red asterisk -->
+                            <label for="accommodation" class="block text-sm font-medium text-gray-300 mb-1">Hostel Accommodation <span class="text-red-500 ml-1">*</span></label>
+                            <select id="accommodation" name="accommodation" required class="w-full bg-gray-700 border border-gray-600 rounded-md py-2 px-3 text-white focus:outline-none focus:ring-2 focus:ring-amber-500">
+                                <option value="" disabled selected>Please select an option</option>
+                                <option value="no">No</option>
+                                <option value="yes">Yes</option>
+                            </select>
+                            <p class="text-xs text-gray-400 mt-1">Note: Accommodation is subject to availability and will be provided on a shared basis.</p>
+                        </div>
+                    </div>
+
+                    <div class="mt-8 text-right">
+                        <button type="submit" class="inline-flex justify-center py-3 px-8 border border-transparent shadow-sm text-lg font-bold rounded-md text-gray-900 bg-amber-500 hover:bg-amber-600 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-offset-gray-800 focus:ring-amber-500 transition-colors">
+                            Submit Registration
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-black text-white py-8">
+        <div class="container mx-auto px-4 text-center text-gray-400">
+            <p>© 2025 NCMST - Indian Institute of Space Science and Technology. All rights reserved.</p>
+            <p class="mt-2 text-sm"></p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
